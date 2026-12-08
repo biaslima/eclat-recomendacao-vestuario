@@ -62,8 +62,4 @@ O programa imprime as regras e os exemplos de recomendação. Também grava `ite
 | `analise.py`, `main.py` | Análise, exemplos, execução e exportação |
 | `graficos/` | Código das visualizações e gráficos agregados da atividade |
 
-## Revisão para o portfólio
-
-A exportação agora grava a contagem de cestas e o suporte relativo em suas colunas corretas. O limite de tamanho passou a podar a busca durante a mineração. A revisão também reduziu as dependências, removeu Tornado e Pygments do ambiente exigido pelo projeto e atualizou os requisitos de Pillow e FontTools para versões corrigidas. [Aviso do Pillow](https://github.com/advisories/GHSA-cfh3-3jmp-rvhc) · [Aviso do FontTools](https://github.com/advisories/GHSA-768j-98cg-p3fv)
-
 Referência da implementação: [Association Rules — The ECLAT Algorithm, Gabriel Reversi](https://medium.com/@gabrielreversi/association-rules-the-eclat-algorithm-96d47f32f992).
