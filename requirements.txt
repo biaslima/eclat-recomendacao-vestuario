@@ -1,0 +1,8 @@
+matplotlib==3.10.7
+numpy==2.3.4
+pandas==2.3.3
+Unidecode==1.4.0
+
+# Dependências dos gráficos fixadas em versões corrigidas.
+fonttools==4.69.1
+Pillow==13.0.0

@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+resultados/
+vendas_dataset.csv
+tia-lu-association-rule-vitoria.pdf
+itemsets_frequentes_eclat.csv
+regras_associacao_eclat.csv
